@@ -525,17 +525,18 @@
           </div>
           <div class="terminal-body">
             <p class="term-line success" id="contactStatus" role="status" aria-live="polite" hidden></p>
-            <!-- Direct inbox delivery via FormSubmit AJAX (email hidden from HTML) -->
-            <form id="contactForm" method="POST" novalidate>
-              <input type="hidden" name="_subject" value="New message from portfolio">
-              <input type="hidden" name="_template" value="table">
-              <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <!-- Direct inbox delivery via Web3Forms (real email is 100% hidden) -->
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <input type="hidden" name="access_key" value="24b92455-b617-4f9f-afd6-bd1495a65c83">
+              <input type="hidden" name="subject" value="New message from portfolio">
+              <input type="hidden" name="from_name" value="Aman Patel Portfolio">
+              <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
               <label class="term-line" for="name">Enter Name</label>
               <input class="term-input" id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
 
               <label class="term-line" for="email">Enter Email</label>
-              <input class="term-input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <input class="term-input" id="email" name="email" type="email" placeholder="recruiter@company.com" autocomplete="email" required>
 
               <label class="term-line" for="message">Enter Message</label>
               <textarea class="term-input" id="message" name="message" rows="3" placeholder="Internship opportunity, project chat, or hi!" required></textarea>

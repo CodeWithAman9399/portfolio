@@ -168,15 +168,14 @@
     });
   });
 
-  // Direct inbox delivery via FormSubmit AJAX (original email hidden from HTML/UI)
+  // Direct inbox delivery via Web3Forms (real email is 100% hidden on Web3Forms servers)
   const form = document.getElementById('contactForm');
   const status = document.getElementById('contactStatus');
   const submitBtn = document.getElementById('contactSubmitBtn');
 
   if (form && status) {
-    // Paste your FormSubmit alias token here (from the activation email) to remove the encoded email completely.
-    const FORMSUBMIT_TOKEN = '';
-    const endpoint = `https://formsubmit.co/ajax/${FORMSUBMIT_TOKEN || atob('a3AxNzQ5MDQ0QGdtYWlsLmNvbQ==')}`;
+    const endpoint = 'https://api.web3forms.com/submit';
+    const accessKey = '24b92455-b617-4f9f-afd6-bd1495a65c83';
     const submitLabel = submitBtn ? submitBtn.querySelector('span') : null;
     const defaultBtnText = submitLabel ? submitLabel.textContent : 'Send Message';
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -190,8 +189,8 @@
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
-      // Spam trap: ignore bots that fill the hidden honeypot field
-      if (form.elements._honey && form.elements._honey.value) {
+      // Spam trap: ignore bots that check the hidden botcheck box
+      if (form.elements.botcheck && form.elements.botcheck.checked) {
         form.reset();
         return;
       }
@@ -230,25 +229,21 @@
             Accept: 'application/json',
           },
           body: JSON.stringify({
+            access_key: accessKey,
+            subject: `Portfolio inquiry from ${name}`,
+            from_name: 'Aman Patel Portfolio',
             name,
             email,
             message,
-            _subject: `Portfolio inquiry from ${name}`,
-            _template: 'table',
+            botcheck: '',
           }),
         });
 
         const data = await res.json().catch(() => ({}));
-        const ok = res.ok && (data.success === true || data.success === 'true');
 
-        if (ok) {
+        if (res.ok && data.success) {
           showStatus('success', '> message sent! thanks — I will reply soon.');
           form.reset();
-        } else if (data.message && /activat/i.test(data.message)) {
-          showStatus(
-            'error',
-            '> form awaiting one-time inbox activation. please check your inbox or connect on LinkedIn.'
-          );
         } else {
           showStatus(
             'error',

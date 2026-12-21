@@ -30,19 +30,13 @@ Fast, zero-framework static developer portfolio tailored for **GitHub Pages** wi
 4. Click **Save**. Your site will go live in ~1 minute at:
    - `https://codewithaman9399.github.io/Porfolio/` (or `https://codewithaman9399.github.io/` if named `<username>.github.io`).
 
-## Contact Form Setup (1-Time Activation)
+## Contact Form (Web3Forms)
 
-The form submits directly to your inbox via **FormSubmit** (no signup or API key needed):
-
-1. Deploy your site to GitHub Pages.
-2. Submit one test message from the live site (note: FormSubmit blocks `file://` local previews).
-3. Open the confirmation email from FormSubmit and click **Activate Form**.
-4. **Hide your email completely:** Paste the random string token from FormSubmit's activation email into `FORMSUBMIT_TOKEN` in `script.js` — once set, the encoded fallback is no longer used.
+The `contact.sh` form sends messages straight to your inbox via **Web3Forms** (no activation emails, no backend needed, and your real email address is **100% hidden** from the site and source code). You can view submissions and manage spam settings anytime from your [Web3Forms Dashboard](https://app.web3forms.com/).
 
 ## Optional Upgrades
 
 - **Project repo links:** Replace generic `https://github.com/CodeWithAman9399` links in `index.html` with each project's exact GitHub repo URL once pushed.
-- **Alternative form backend:** You can swap the FormSubmit endpoint for [Web3Forms](https://web3forms.com/) or [Formspree](https://formspree.io/) anytime.
 
 ## Legacy Files
 
