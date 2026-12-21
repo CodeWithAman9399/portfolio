@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aman Patel — CS Undergraduate &amp; Backend Developer</title>
+<meta name="description" content="Portfolio of Aman Patel, a B.Tech CSE student specializing in backend development, RESTful APIs, Node.js, Python, Java, MongoDB, and Generative AI.">
+<meta name="author" content="Aman Patel">
+<meta name="theme-color" content="#0b0f1a" id="themeColorMeta">
+
+<!-- Apply saved theme before first paint (prevents flash) -->
+<script>
+  try {
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.dataset.theme = 'light';
+      document.getElementById('themeColorMeta').content = '#f4f6fb';
+    }
+  } catch (e) {}
+</script>
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aman Patel — CS Undergraduate &amp; Backend Developer">
+<meta property="og:description" content="Full-stack &amp; backend engineering portfolio featuring Node.js, Express, Python, Flask, Java, MongoDB, and OCI Generative AI projects.">
+
+<!-- Inline SVG Favicon (0 extra HTTP requests) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f1a'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23232b45' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%237ee8c7'%3E%3E_%3C/text%3E%3C/svg%3E">
+
+<!-- Non-blocking Google Fonts with instant system fallback -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+</noscript>
+
+<!-- Stylesheet -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Nav: styled like an editor tab bar -->
+<header>
+  <nav class="tabbar" id="tabbar" aria-label="Primary navigation">
+    <div class="tabbar-inner">
+      <a class="tab tab-brand" href="#home"><span class="dot" aria-hidden="true"></span>Aman.dev</a>
+      <button class="tab-toggle" id="tabToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="tabs">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div class="tabs" id="tabs">
+        <a class="tab" href="#home">About</a>
+        <a class="tab" href="#skills">Skills</a>
+        <a class="tab" href="#projects">Projects/</a>
+        <a class="tab" href="#education">Education</a>
+        <a class="tab" href="#certifications">Certs</a>
+        <a class="tab" href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Hanging Bulb with Pull-Thread at Left (Dark / Light mode toggle) -->
+<button
+  class="bulb-switch"
+  id="themePull"
+  type="button"
+  role="switch"
+  aria-checked="false"
+  aria-label="Pull thread to switch to light mode"
+  title="Pull thread to switch to light mode"
+>
+  <span class="bulb-glow" aria-hidden="true"></span>
+  <svg class="bulb-svg" viewBox="0 0 72 104" width="72" height="104" aria-hidden="true">
+    <!-- Left pull-thread (stays anchored at top navbar; bead knob moves down when pulled) -->
+    <line class="pull-thread" x1="14" y1="0" x2="14" y2="70"/>
+    <g class="pull-knob-group">
+      <circle class="pull-knob" cx="14" cy="72.5" r="4.2"/>
+      <circle class="pull-knob-shine" cx="12.8" cy="71.2" r="1.2"/>
+    </g>
+
+    <!-- Hanging Edison bulb -->
+    <g class="bulb-body">
+      <line class="bulb-rope" x1="46" y1="0" x2="46" y2="48" stroke-width="2.4" stroke-linecap="round"/>
+      <rect class="bulb-socket" x="40" y="45" width="12" height="11" rx="2"/>
+      <line class="bulb-thread" x1="40" y1="49" x2="52" y2="49"/>
+      <line class="bulb-thread" x1="40" y1="52.5" x2="52" y2="52.5"/>
+      <path class="bulb-glass" d="M41.5 56h9c.2 3.5 1.2 5.8 3.2 8.2 2.4 2.8 3.8 5.6 3.8 9.3 0 6.8-5.1 12-11.5 12s-11.5-5.2-11.5-12c0-3.7 1.4-6.5 3.8-9.3 2-2.4 3-4.7 3.2-8.2z"/>
+      <path class="bulb-filament" d="M43 57v13.5l1.6-2.2 1.4 2.4 1.4-2.4 1.6 2.2V57"/>
+      <path class="bulb-shine" d="M38.6 71c-.3 3.9 1.1 7.2 3.7 9.2"/>
+      <g class="bulb-rays">
+        <line x1="46" y1="90" x2="46" y2="95"/>
+        <line x1="31" y1="86" x2="34.5" y2="83"/>
+        <line x1="61" y1="86" x2="57.5" y2="83"/>
+        <line x1="26" y1="73" x2="30.5" y2="73"/>
+        <line x1="66" y1="73" x2="61.5" y2="73"/>
+      </g>
+    </g>
+  </svg>
+</button>
+
+<main id="main">
+  <!-- Hero / About -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Jaipur, India &middot; Open to SDE Internships</p>
+          <h1 class="hero-title">Aman Patel</h1>
+          <p class="hero-role">Computer Science Undergraduate &amp; Backend Developer</p>
+          <p class="hero-summary">
+            Third-year B.Tech CSE student with hands-on experience in full-stack web development, RESTful API design, and secure authentication using Node.js, Express.js, Python, Flask, and MongoDB. Oracle-certified Generative AI Professional with strong foundations in DSA and OOP.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-solid">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+              View projects
+            </a>
+            <a href="Aman_Patel_Resume.pdf" class="btn btn-outline" download>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="editor-window" aria-label="Developer profile code snippet">
+          <div class="editor-titlebar">
+            <span class="win-dot red" aria-hidden="true"></span>
+            <span class="win-dot yellow" aria-hidden="true"></span>
+            <span class="win-dot green" aria-hidden="true"></span>
+            <span class="editor-filename">profile.js</span>
+          </div>
+          <div class="editor-body">
+<pre><code><span class="ln">1</span><span class="kw">const</span> <span class="var">aman</span> <span class="op">=</span> <span class="punc">{</span>
+<span class="ln">2</span>  <span class="prop">role</span><span class="punc">:</span> <span class="str">"Backend &amp; Full-Stack Dev"</span><span class="punc">,</span>
+<span class="ln">3</span>  <span class="prop">degree</span><span class="punc">:</span> <span class="str">"B.Tech CSE '28"</span><span class="punc">,</span>
+<span class="ln">4</span>  <span class="prop">stack</span><span class="punc">:</span> <span class="punc">[</span><span class="str">"Node.js"</span><span class="punc">,</span> <span class="str">"Python"</span><span class="punc">,</span> <span class="str">"Java"</span><span class="punc">]</span><span class="punc">,</span>
+<span class="ln">5</span>  <span class="prop">db</span><span class="punc">:</span> <span class="punc">[</span><span class="str">"MongoDB"</span><span class="punc">,</span> <span class="str">"MySQL"</span><span class="punc">]</span><span class="punc">,</span>
+<span class="ln">6</span>  <span class="prop">cert</span><span class="punc">:</span> <span class="str">"OCI 2025 GenAI Pro"</span><span class="punc">,</span>
+<span class="ln">7</span>  <span class="prop">focus</span><span class="punc">:</span> <span class="str">"REST APIs &amp; DSA"</span><span class="punc">,</span>
+<span class="ln">8</span>  <span class="prop">status</span><span class="punc">:</span> <span class="str">"seeking SDE internship"</span>
+<span class="ln">9</span><span class="punc">}</span><span class="cursor" aria-hidden="true">&nbsp;</span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick highlights -->
+      <div class="stats-grid" aria-label="Quick highlights">
+        <div class="stat-card">
+          <span class="stat-value">3rd Year</span>
+          <span class="stat-label">B.Tech CSE &middot; Expected 2028</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">80+</span>
+          <span class="stat-label">LeetCode Problems Solved (Java)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">7</span>
+          <span class="stat-label">MongoDB Credly Badges</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">OCI '25</span>
+          <span class="stat-label">Certified GenAI Professional</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills" class="section-alt">
+    <div class="container">
+      <h2 class="section-title">What I work with</h2>
+
+      <div class="grid grid-3">
+        <div class="panel">
+          <svg class="icon panel-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3m-3-9-2 12"/></svg>
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <svg class="icon panel-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>
+          <h3>Backend &amp; Web</h3>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">Flask</span>
+            <span class="tag">RESTful APIs</span>
+            <span class="tag">JWT Auth</span>
+            <span class="tag">bcrypt</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <svg class="icon panel-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+          <h3>Databases &amp; AI</h3>
+          <div class="tags">
+            <span class="tag">MongoDB</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Vector Search</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Schema Design</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <svg class="icon panel-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H7a4 4 0 0 1-.8-7.92A6 6 0 0 1 17.8 9a4.5 4.5 0 0 1-.3 10z"/></svg>
+          <h3>Cloud &amp; Tools</h3>
+          <div class="tags">
+            <span class="tag">Google Cloud</span>
+            <span class="tag">Oracle Cloud (OCI)</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+          </div>
+        </div>
+
+        <div class="panel panel-wide">
+          <svg class="icon panel-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.4 8.1l3.2 7.8m6-7.8-3.2 7.8"/></svg>
+          <h3>CS Fundamentals</h3>
+          <div class="tags">
+            <span class="tag">Data Structures &amp; Algorithms</span>
+            <span class="tag">Object-Oriented Programming (OOP)</span>
+            <span class="tag">Operating Systems</span>
+            <span class="tag">Computer Networks</span>
+            <span class="tag">Version Control</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Things I've built</h2>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all">All (5)</button>
+          <button class="filter-btn" type="button" data-filter="web">Backend &amp; Web</button>
+          <button class="filter-btn" type="button" data-filter="ai">Python &amp; AI</button>
+          <button class="filter-btn" type="button" data-filter="core">Java &amp; DSA</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="projectGrid">
+        <!-- Constitution Learning Platform -->
+        <article class="file-card" data-category="web">
+          <div class="file-card-top">
+            <div class="file-card-head">
+              <span class="lang-dot lang-node" aria-hidden="true"></span>
+              <h3>Constitution Learning Platform</h3>
+            </div>
+            <span class="card-date">2025 &ndash; Present</span>
+          </div>
+          <p class="card-desc">Full-stack platform for learning the Indian Constitution with secure stateless authentication and read-optimized document storage.</p>
+          <ul class="card-points">
+            <li>Built RESTful APIs for auth and content CRUD with JWT, bcrypt hashing, and standardized HTTP status handling.</li>
+            <li>Modeled MongoDB schemas for fast reads with a responsive HTML, CSS, and JavaScript frontend.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">JWT</span>
+              <span class="tag">bcrypt</span>
+            </div>
+            <a href="https://github.com/CodeWithAman9399" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Jarvis -->
+        <article class="file-card" data-category="ai">
+          <div class="file-card-top">
+            <div class="file-card-head">
+              <span class="lang-dot lang-py" aria-hidden="true"></span>
+              <h3>Jarvis &mdash; Voice AI Assistant</h3>
+            </div>
+            <span class="card-date">2025</span>
+          </div>
+          <p class="card-desc">Modular Python voice-controlled assistant built for conversational AI interaction and desktop task automation.</p>
+          <ul class="card-points">
+            <li>Combined OpenAI API, Google Speech Recognition, and pyttsx3 for responsive speech-to-action workflows.</li>
+            <li>Integrated OpenAI and NewsAPI endpoints with structured error handling and environment-based secrets.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">OpenAI API</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">Automation</span>
+            </div>
+            <a href="https://github.com/CodeWithAman9399" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Library Management System -->
+        <article class="file-card" data-category="core">
+          <div class="file-card-top">
+            <div class="file-card-head">
+              <span class="lang-dot lang-java" aria-hidden="true"></span>
+              <h3>Library Management System</h3>
+            </div>
+            <span class="card-date">2025</span>
+          </div>
+          <p class="card-desc">Object-oriented Java console application managing book issuing, returning, searching, and inventory records.</p>
+          <ul class="card-points">
+            <li>Applied encapsulation, inheritance, and polymorphism following the Open/Closed Principle for extensibility.</li>
+            <li>Persisted records reliably using Java file handling with clean separation across modules.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">Java</span>
+              <span class="tag">OOP</span>
+              <span class="tag">File Handling</span>
+              <span class="tag">SOLID</span>
+            </div>
+            <a href="https://github.com/CodeWithAman9399/Library-Management-System-Java" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              Code
+            </a>
+          </div>
+        </article>
+
+        <!-- DSA Practice Repository -->
+        <article class="file-card" data-category="core">
+          <div class="file-card-top">
+            <div class="file-card-head">
+              <span class="lang-dot lang-java" aria-hidden="true"></span>
+              <h3>DSA Practice Repository (Java)</h3>
+            </div>
+            <span class="card-date">2024 &ndash; Present</span>
+          </div>
+          <p class="card-desc">Structured Java repository documenting core data structures, algorithms, and problem-solving patterns.</p>
+          <ul class="card-points">
+            <li>Implemented 30+ data structures and algorithms (trees, heaps, sorting, binary search) in Java with complexity analysis.</li>
+            <li>Solved 80+ LeetCode problems across arrays, strings, trees, graphs, and dynamic programming.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">Java</span>
+              <span class="tag">DSA</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">80+ LeetCode</span>
+            </div>
+            <a href="https://github.com/CodeWithAman9399" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Personal Portfolio Website -->
+        <article class="file-card file-card-wide" data-category="web">
+          <div class="file-card-top">
+            <div class="file-card-head">
+              <span class="lang-dot lang-js" aria-hidden="true"></span>
+              <h3>Personal Portfolio Website</h3>
+            </div>
+            <span class="card-date">2025 &ndash; Present</span>
+          </div>
+          <p class="card-desc">This fast-loading static portfolio, redesigned from Flask for zero-latency hosting on GitHub Pages with a code-editor aesthetic.</p>
+          <ul class="card-points">
+            <li>Zero frameworks, inline SVG icons, non-blocking web fonts, and responsive CSS Grid/Flexbox layouts.</li>
+          </ul>
+          <div class="card-footer">
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">GitHub Pages</span>
+            </div>
+            <a href="https://github.com/CodeWithAman9399/Porfolio" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              Code
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section-alt">
+    <div class="container">
+      <h2 class="section-title">Academic background</h2>
+
+      <article class="edu-card">
+        <div class="edu-head">
+          <div>
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="edu-school">Poornima University, Jaipur</p>
+          </div>
+          <span class="badge-pill">3rd Year &middot; Expected 2028</span>
+        </div>
+
+        <p class="edu-label">Relevant Coursework</p>
+        <div class="tags">
+          <span class="tag">Data Structures &amp; Algorithms</span>
+          <span class="tag">Database Systems (SQL, NoSQL)</span>
+          <span class="tag">Operating Systems</span>
+          <span class="tag">Computer Networks</span>
+          <span class="tag">Object-Oriented Programming (OOP)</span>
+          <span class="tag">Discrete Mathematics</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications &amp; badges</h2>
+
+      <div class="grid grid-2">
+        <article class="cert-card">
+          <div class="cert-head">
+            <span class="cert-issuer">Oracle University</span>
+            <span class="card-date">Sep 2025 &ndash; Sep 2027</span>
+          </div>
+          <h3>Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</h3>
+          <p class="cert-id">Credential ID: <code>102483072OCI25GAIOCP</code></p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-head">
+            <span class="cert-issuer">Google Cloud</span>
+            <span class="card-date">Jan 2026</span>
+          </div>
+          <h3>Google Cloud Career Launchpad &mdash; Data Analytics Track</h3>
+          <p class="cert-id">Credential ID: <code>zxAE9cyw</code></p>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-head">
+            <span class="cert-issuer">MongoDB &middot; Credly</span>
+            <span class="card-date">7 Badges</span>
+          </div>
+          <h3>MongoDB Developer &amp; AI Skill Badges</h3>
+          <div class="tags">
+            <span class="tag">Building RAG Apps</span>
+            <span class="tag">AI-Powered Search with Vector Search</span>
+            <span class="tag">Schema Design Patterns &amp; Anti-patterns</span>
+            <span class="tag">CRUD Operations</span>
+            <span class="tag">Relational to Document Model</span>
+            <span class="tag">MongoDB &amp; AI Fundamentals</span>
+            <span class="tag">MongoDB Basics for Students</span>
+          </div>
+        </article>
+
+        <article class="cert-card">
+          <div class="cert-head">
+            <span class="cert-issuer">NPTEL &middot; IIT Kharagpur</span>
+            <span class="card-date">Elite</span>
+          </div>
+          <h3>Elite Course Certifications</h3>
+          <ul class="card-points">
+            <li>Mastering Speaking &amp; Presentations &mdash; <strong>78%</strong></li>
+            <li>Sustainable Happiness &mdash; <strong>90%</strong></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coding & Social Profiles -->
+  <section id="profiles" class="section-alt">
+    <div class="container">
+      <h2 class="section-title">Find me online</h2>
+
+      <div class="profile-links">
+        <a href="https://github.com/CodeWithAman9399" target="_blank" rel="noopener noreferrer" class="profile-link">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/aman-patel-4223b732a" target="_blank" rel="noopener noreferrer" class="profile-link">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://leetcode.com/u/aman9399" target="_blank" rel="noopener noreferrer" class="profile-link">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3m-3-9-2 12"/></svg>
+          LeetCode
+        </a>
+        <a href="#contact" class="profile-link">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Send Message
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Say hello</h2>
+
+      <div class="contact-layout">
+        <div class="terminal">
+          <div class="editor-titlebar">
+            <span class="win-dot red" aria-hidden="true"></span>
+            <span class="win-dot yellow" aria-hidden="true"></span>
+            <span class="win-dot green" aria-hidden="true"></span>
+            <span class="editor-filename">contact.sh</span>
+          </div>
+          <div class="terminal-body">
+            <p class="term-line success" id="contactStatus" role="status" aria-live="polite" hidden></p>
+            <!-- Direct inbox delivery via FormSubmit AJAX (email hidden from HTML) -->
+            <form id="contactForm" method="POST" novalidate>
+              <input type="hidden" name="_subject" value="New message from portfolio">
+              <input type="hidden" name="_template" value="table">
+              <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <label class="term-line" for="name">Enter Name</label>
+              <input class="term-input" id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+
+              <label class="term-line" for="email">Enter Email</label>
+              <input class="term-input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+              <label class="term-line" for="message">Enter Message</label>
+              <textarea class="term-input" id="message" name="message" rows="3" placeholder="Internship opportunity, project chat, or hi!" required></textarea>
+
+              <button class="btn btn-solid btn-block" id="contactSubmitBtn" type="submit">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7zM22 2 11 13"/></svg>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <aside class="contact-info">
+          <div class="panel">
+            <h3>Direct contact</h3>
+            <p class="contact-desc">Seeking SDE &amp; backend engineering internships. Feel free to reach out by email or connect on LinkedIn.</p>
+
+            <div class="contact-meta">
+              <div class="meta-row">
+                <span class="meta-label">Email</span>
+                <span class="meta-private">Hidden for privacy &middot; use the form</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Location</span>
+                <span>Jaipur, India</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Availability</span>
+                <span class="accent-green">Open to internships</span>
+              </div>
+            </div>
+
+            <a class="btn btn-outline btn-block" href="https://www.linkedin.com/in/aman-patel-4223b732a" target="_blank" rel="noopener noreferrer">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>Connect on LinkedIn</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-inner">
+    <p>&copy; <span id="year">2026</span> Aman Patel &middot; Static site hosted on GitHub Pages</p>
+    <a href="#home" class="footer-top">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
