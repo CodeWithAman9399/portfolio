@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://codewithaman9399.github.io/sitemap.xml
+Sitemap: https://codewithaman9399.github.io/portfolio/sitemap.xml
