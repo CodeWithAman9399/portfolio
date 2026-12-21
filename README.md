@@ -22,13 +22,13 @@ Fast, zero-framework static developer portfolio tailored for **GitHub Pages** wi
 
 ## Deploy on GitHub Pages
 
-1. Push the contents of this folder to your GitHub repository (e.g., `CodeWithAman9399/portfolio` or `CodeWithAman9399/CodeWithAman9399.github.io`).
+1. Push the contents of this folder to your GitHub repository (`CodeWithAman9399/CodeWithAman9399.github.io`).
 2. Open your repository on GitHub and go to **Settings → Pages**.
 3. Under **Build and deployment**, set:
    - **Source:** Deploy from a branch
    - **Branch:** `main` and folder `/ (root)`
 4. Click **Save**. Your site will go live in ~1 minute at:
-   - `https://codewithaman9399.github.io/portfolio/` (or `https://codewithaman9399.github.io/` if named `<username>.github.io`).
+   - `https://codewithaman9399.github.io/`
 
 ## Contact Form (Web3Forms)
 
